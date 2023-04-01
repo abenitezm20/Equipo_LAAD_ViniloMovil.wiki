@@ -10,18 +10,18 @@ Acta Reunion Inicial [30/03/2023](https://uniandes-my.sharepoint.com/:b:/g/perso
 
 ### Historias de usuario
 
-[HU01]()
+[HU01-Consultar catálogo de álbumes]()
 
-[HU02]()
+[HU02-Consultar la información detallada de un álbum]()
 
-[HU03]()
+[HU03-Consultar el listado de artistas]()
 
-[HU04]()
+[HU04-Consultar la información detallada de un artista]()
 
-[HU05]()
+[HU05-Consultar listado de coleccionistas]()
 
-[HU06]()
+[HU06-Consultar la información detallada de coleccionista]()
 
-[HU07]()
+[HU07-Crear un álbum]()
 
-[HU08]()
+[HU08-Comentar un álbum]()
