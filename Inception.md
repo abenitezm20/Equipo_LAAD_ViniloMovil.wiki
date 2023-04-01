@@ -20,3 +20,7 @@ Acta Reunion Inicial [30/03/2023](https://uniandes-my.sharepoint.com/:b:/g/perso
 |[HU06](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU06)|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales |
 |[HU07](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU07)|Crear un álbum|Como coleccionista quiero agregar un álbum al listado|
 |[HU09](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU09)|Comentar un álbum|Como coleccionista quiero comentar un álbum para dar a conocer mi opinión|
+
+
+### Flujo de Actividades
+![flowmap](https://user-images.githubusercontent.com/111475768/229323344-af51ca29-3792-49ce-af13-53f559d0b327.png)
