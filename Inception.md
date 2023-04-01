@@ -1,5 +1,5 @@
 
-### Actas Reuniones
+### Actas Reuniones:
 
 Acta Reunion Inicial [30/03/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EUAjmAcyGWpApYsiJrh6RO8B6tBw62vpjumqTuQefbL2ew?e=MKQPqL)
 
