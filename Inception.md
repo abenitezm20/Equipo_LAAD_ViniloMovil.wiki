@@ -24,4 +24,4 @@ Acta Reunion Inicial [30/03/2023](https://uniandes-my.sharepoint.com/:b:/g/perso
 
 [HU07-Crear un álbum](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU07)
 
-[HU08-Comentar un álbum](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU08)
+[HU09-Comentar un álbum](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU09)
