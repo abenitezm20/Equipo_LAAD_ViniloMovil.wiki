@@ -12,7 +12,7 @@ Acta Reunion Inicial [30/03/2023](https://uniandes-my.sharepoint.com/:b:/g/perso
 
 |Código|Nombre|Descripción|
 |------|------|-----------|
-|[HU01](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU01)|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
+|[HU01](HU01)|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan |
 |[HU02](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU02)|Consultar la información detallada de un álbum|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |
 |[HU03](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU03)|Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan|
 |[HU04](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU04)|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |
