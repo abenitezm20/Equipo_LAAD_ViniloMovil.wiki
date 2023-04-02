@@ -3,7 +3,7 @@ Welcome to the Equipo_LAAD_ViniloMovil wiki!
 <table>
   <tr>
     <th>Proyecto</th>
-    <td><a href="https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil"> LAAD_ViniloMovil </a> </td>
+    <td><a href="https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil" alt="Repositorio Proyecto"> LAAD_ViniloMovil </a> </td>
   </tr>
   <tr>
     <th>Grupo</th>
