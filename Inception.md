@@ -23,4 +23,6 @@ Acta Reunion Inicial [30/03/2023](https://uniandes-my.sharepoint.com/:b:/g/perso
 
 
 ### Flujo de Actividades
+[WireFrame Vinilos](https://marvelapp.com/prototype/jbdci2e/screen/91177172)
+
 ![flowmap](https://user-images.githubusercontent.com/111475768/229323344-af51ca29-3792-49ce-af13-53f559d0b327.png)
