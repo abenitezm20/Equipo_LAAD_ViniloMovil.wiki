@@ -10,6 +10,8 @@ Acta Reunion Inicial [30/03/2023](https://uniandes-my.sharepoint.com/:b:/g/perso
 
 ### Historias de usuario
 
+Se añade la estimación de puntos de historia, utilizando el metodo de planning poker y utilizando como historia base la HU02.
+
 |Código|Nombre|Descripción|Estimación|
 |------|------|-----------|----------|
 |[HU01](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU01)|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | 8 |
