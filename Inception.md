@@ -23,6 +23,8 @@ Se añade la estimación de puntos de historia, utilizando el metodo de planning
 |[HU07](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU07)|Crear un álbum|Como coleccionista quiero agregar un álbum al listado| 8 |
 |[HU09](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/wiki/HU09)|Comentar un álbum|Como coleccionista quiero comentar un álbum para dar a conocer mi opinión| 8 |
 
+### Backlog
+El backlog completo se puede consultar [aqui](https://github.com/users/abenitezm20/projects/3/views/4)
 
 ### Flujo de Actividades
 [WireFrame Vinilos](https://marvelapp.com/prototype/jbdci2e/screen/91177172)
