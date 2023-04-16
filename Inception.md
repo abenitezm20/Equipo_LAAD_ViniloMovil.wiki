@@ -2,6 +2,7 @@
 ### Actas Reuniones:
 
 Acta Reunion Inicial [30/03/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EUAjmAcyGWpApYsiJrh6RO8B6tBw62vpjumqTuQefbL2ew?e=MKQPqL)
+Acta Reunion w2  [13/04/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/ETdZCqXenXdHnXrf0TozWm4BQJDXpa_bruEwklsdMzGgZQ?e=pD1vHX)
 
 
 ### Entregables:
