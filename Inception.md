@@ -27,5 +27,6 @@ Se añade la estimación de puntos de historia, utilizando el metodo de planning
 ### Flujo de Actividades
 [WireFrame Vinilos](https://marvelapp.com/prototype/jbdci2e/screen/91177172)
 
-![flowmap_Vinilos](https://user-images.githubusercontent.com/111399963/232326291-f1ffc3b1-a08c-463d-be39-4146aa79b782.png)
+![flowmap_Vinilos](https://user-images.githubusercontent.com/111399963/232333710-a19c35fc-8ba9-4e57-9927-f26e8bb1292c.png)
+
 
