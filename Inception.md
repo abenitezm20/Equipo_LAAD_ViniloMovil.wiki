@@ -34,3 +34,7 @@ El backlog completo se puede consultar [aqui](https://github.com/users/abenitezm
 ![flowmap_Vinilos](https://user-images.githubusercontent.com/111399963/232333710-a19c35fc-8ba9-4e57-9927-f26e8bb1292c.png)
 
 
+### Retrospectiva
+
+Enlace [Miro](https://miro.com/app/board/uXjVMR4LhBI=/)
+![image](https://user-images.githubusercontent.com/111475768/233536876-951032ec-8080-4fc4-b9d1-71f64853e58b.png)
