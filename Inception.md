@@ -5,8 +5,6 @@ Acta Reunion Inicial [30/03/2023](https://uniandes-my.sharepoint.com/:b:/g/perso
 
 Acta Reunion W2  [13/04/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/ETdZCqXenXdHnXrf0TozWm4BQJDXpa_bruEwklsdMzGgZQ?e=pD1vHX)
 
-Acta Reunion W3  [17/04/2023](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11292331/Acta.Reunion.W3.pdf)
-
 
 ### Entregables:
 
