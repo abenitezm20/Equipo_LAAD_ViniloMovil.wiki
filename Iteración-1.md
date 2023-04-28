@@ -15,7 +15,16 @@ El backend se publico en Heroku, de manera que la aplicacion movil se pueda cone
 https://uniandes-my.sharepoint.com/:u:/g/personal/d_ochoas_uniandes_edu_co/EdTUjbw9EqdMn-OmxyQ_afABa13NFHroEk3WZhNeqp_rww?e=cKG0HU
 
 
-### Arquitectura
-![image](https://user-images.githubusercontent.com/111323164/233859654-506fc436-d043-4652-9536-95dad650bdf5.png)
+***
 
+## Diseño arquitectónico
 
+En esta primera iteración la aplicación móvil cuenta con el desarrollo de las historias de usuario HU01 Consultar catálogo de álbumes, HU03 Consultar listado de artistas y el despliegue del backend proporcionado en la nube. El siguiente diseño arquitectónico incluye las dos HU mencionadas donde se incluye el diagrama de componentes, paquetes y clases:
+
+### Diagrama de componentes
+![image](https://user-images.githubusercontent.com/111323164/235261591-a11ff0ff-ed23-400e-91ec-82813897d55c.png)
+
+### Diagrama de paquetes
+![image](https://user-images.githubusercontent.com/111323164/235261632-48e1ca3f-636a-4a26-934f-e82bfc43ea0a.png)
+
+### Diagrama de clases
