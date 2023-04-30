@@ -37,4 +37,4 @@ Para un mejor entendimiento de las pruebas realizadas se comparte [Video](https:
 Asi mismo, y en modo resumen los resultados fueron los siguientes:
 ![image](https://user-images.githubusercontent.com/111475768/235379323-414549e0-97d4-455d-81c9-efe328419c33.png)
 ![image](https://user-images.githubusercontent.com/111475768/235379352-44d567c6-3f99-4533-ac6e-8beaa4ab71b1.png)
-
+Archivo [Log](https://uniandes-my.sharepoint.com/:u:/g/personal/a_benitezm_uniandes_edu_co/ESwHJYjilbFLl1mINe71aZwBY2ymj-7rMfY7uUi2h-WZDg?e=vN5kUj)
