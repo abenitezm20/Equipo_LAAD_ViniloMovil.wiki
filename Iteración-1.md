@@ -30,7 +30,9 @@ En esta primera iteración la aplicación móvil cuenta con el desarrollo de las
 ### Diagrama de clases
 
 ***
-## Resultado de las pruebas automatizadas
+## Estrategia de pruebas automatizadas
+
+La estrategia de pruebas se plantea en el siguiente [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EQQzB0v_jCBGhpNFJIpWIkoBp1tr7fZaZNYS62GUmT4JKg?e=7oDjr2)
 
 Para un mejor entendimiento de las pruebas realizadas se comparte [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/a_benitezm_uniandes_edu_co/EZ0NycGL0KhMsHDec0YjPx0BF8H8Q907LsdVfat-Jz9kQw?e=qfVgZm) con el proceso de ejecucíon y resultado de las mismas.
 
