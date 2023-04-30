@@ -28,3 +28,13 @@ En esta primera iteración la aplicación móvil cuenta con el desarrollo de las
 ![image](https://user-images.githubusercontent.com/111323164/235261632-48e1ca3f-636a-4a26-934f-e82bfc43ea0a.png)
 
 ### Diagrama de clases
+
+***
+## Resultado de las pruebas automatizadas
+
+Para un mejor entendimiento de las pruebas realizadas se comparte [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/a_benitezm_uniandes_edu_co/EZ0NycGL0KhMsHDec0YjPx0BF8H8Q907LsdVfat-Jz9kQw?e=qfVgZm) con el proceso de ejecucíon y resultado de las mismas.
+
+Asi mismo, y en modo resumen los resultados fueron los siguientes:
+![image](https://user-images.githubusercontent.com/111475768/235379323-414549e0-97d4-455d-81c9-efe328419c33.png)
+![image](https://user-images.githubusercontent.com/111475768/235379352-44d567c6-3f99-4533-ac6e-8beaa4ab71b1.png)
+
