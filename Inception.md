@@ -36,6 +36,6 @@ El backlog completo se puede consultar [aqui](https://github.com/users/abenitezm
 
 ### Retrospectiva
 
-Enlace [Miro](https://miro.com/app/board/uXjVMR4LhBI=/)
+Enlace [Miro](https://miro.com/app/board/uXjVMR4LhBI=/?share_link_id=901757847756)
 ![image](https://user-images.githubusercontent.com/111475768/235371590-ea6cbb01-6a5b-4854-9b05-3b426be9b0b0.png)
 
