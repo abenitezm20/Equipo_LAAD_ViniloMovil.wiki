@@ -12,7 +12,7 @@ El backend se publico en Heroku, de manera que la aplicacion movil se pueda cone
 ![image](https://user-images.githubusercontent.com/111475768/233859495-5f49f1ef-b70c-4d8f-909c-b4b8d920822a.png)
 
 ### Avance aplicación (APK)
-https://uniandes-my.sharepoint.com/:u:/g/personal/d_ochoas_uniandes_edu_co/EdTUjbw9EqdMn-OmxyQ_afABa13NFHroEk3WZhNeqp_rww?e=cKG0HU
+https://uniandes-my.sharepoint.com/:u:/g/personal/a_benitezm_uniandes_edu_co/EQPeXyNBwU5PlNmYa2JYRhwB8oCNj3wYUwlieBBlpWLEHQ?e=0dzh6a
 
 
 ***
