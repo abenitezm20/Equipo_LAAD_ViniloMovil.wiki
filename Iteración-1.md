@@ -29,6 +29,9 @@ En esta primera iteración la aplicación móvil cuenta con el desarrollo de las
 
 ### Diagrama de clases
 
+![image](https://user-images.githubusercontent.com/111399963/235380273-dcebc0a0-7c6d-4a63-b21c-643e51a4e672.png)
+
+
 ***
 ## Estrategia de pruebas automatizadas
 
