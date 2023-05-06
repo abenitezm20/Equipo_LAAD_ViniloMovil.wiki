@@ -47,7 +47,6 @@ Asi mismo, y en modo resumen los resultados fueron los siguientes:
 Archivo [Log](https://uniandes-my.sharepoint.com/:u:/g/personal/a_benitezm_uniandes_edu_co/ESwHJYjilbFLl1mINe71aZwBY2ymj-7rMfY7uUi2h-WZDg?e=vN5kUj)
 
 ## Burn Down Chart
-![image](https://user-images.githubusercontent.com/111399963/236648248-ac4d4b02-c575-473f-b95f-530f86a87f61.png)
-
+![image](https://user-images.githubusercontent.com/111399963/236648553-9fd3a00b-684d-4e8c-9822-bc15a63b5be1.png)
 
 
