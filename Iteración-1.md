@@ -47,6 +47,8 @@ Asi mismo, y en modo resumen los resultados fueron los siguientes:
 Archivo [Log](https://uniandes-my.sharepoint.com/:u:/g/personal/a_benitezm_uniandes_edu_co/ESwHJYjilbFLl1mINe71aZwBY2ymj-7rMfY7uUi2h-WZDg?e=vN5kUj)
 
 ## Burn Down Chart
+A continuación podemos observar que el cierra de las dos HU planeadas se realizo el día domingo de la segunda semana, esto debido a la dependencia que existia entre las HU, por lo que el desarrollo de las actividades eran secuenciales segun cada integrante iba culminando. A pesar de dicha dependencia se logro la realización de cada una de las actividades y por ende el cierre de las HU planeadas para el Spring.
+
 ![image](https://user-images.githubusercontent.com/111399963/236648553-9fd3a00b-684d-4e8c-9822-bc15a63b5be1.png)
 
 
