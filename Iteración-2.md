@@ -27,4 +27,5 @@ El siguiente diseño arquitectónico contiene las HU listadas anteriormente incl
 ![image](https://user-images.githubusercontent.com/111323164/236650409-f29c5944-dfcf-462d-a1fb-d250011de3bd.png)
 
 ### Diagrama de clases
+![image](https://user-images.githubusercontent.com/111399963/236651524-feb52836-6ec2-4a39-bd97-e10443c9566d.png)
 
