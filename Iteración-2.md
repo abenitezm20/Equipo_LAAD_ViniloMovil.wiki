@@ -18,7 +18,7 @@ Continuando con el desarrollo de la aplicación móvil en esta segunda iteració
 * HU02 Consultar la información detallada de un álbum
 * HU03 Consultar listado de artistas
 * HU05 Consultar listado de coleccionistas
-* HU09 Comentar un álbum
+* HU06 Consultar la información detallada del coleccionista
 
 El siguiente diseño arquitectónico contiene las HU listadas anteriormente incluyendo el diagrama de componentes, paquetes y clases:
 
