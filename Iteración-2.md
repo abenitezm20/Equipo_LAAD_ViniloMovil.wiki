@@ -4,6 +4,8 @@ Acta Reunión W5
 
 
 ## Avance aplicación (APK)
+El APK generado es a partir de la rama dev mientras termina la iteración y se genera la entrega completa con release.
+[APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_ochoas_uniandes_edu_co/ETBJZWHl1hdLjcfPIEti30YBO_81qy1pp2qS-ovkox9htQ?e=uh8h0n)
 
 
 
