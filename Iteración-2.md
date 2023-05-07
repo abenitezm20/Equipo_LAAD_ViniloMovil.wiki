@@ -24,12 +24,14 @@ Continuando con el desarrollo de la aplicación móvil en esta segunda iteració
 El siguiente diseño arquitectónico contiene las HU listadas anteriormente incluyendo el diagrama de componentes, paquetes y clases:
 
 ### Diagrama de componentes
-![image](https://user-images.githubusercontent.com/111323164/236695270-7f20cf15-d6f1-4f94-a419-7baee20d4093.png)
+![image](https://user-images.githubusercontent.com/111399963/236696279-4e6d53e0-f75e-4c2b-aeea-2e9c29007120.png)
+
 
 ### Diagrama de paquetes
-![image](https://user-images.githubusercontent.com/111323164/236695775-d388b571-4225-455c-8cec-cb3895effd60.png)
+![image](https://user-images.githubusercontent.com/111399963/236696313-7655edf0-225e-4e1a-90a2-235eafdde26f.png)
 
 ### Diagrama de clases
-![image](https://user-images.githubusercontent.com/111399963/236695344-ee813bf4-dc7d-401f-8772-5bfbdd7d8652.png)
+![image](https://user-images.githubusercontent.com/111399963/236696330-f49bc9da-b64b-4c11-8601-c3de124c1827.png)
+
 
 
