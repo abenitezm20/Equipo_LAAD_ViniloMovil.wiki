@@ -4,7 +4,6 @@ Acta Reunion W3  [17/04/2023](https://github.com/abenitezm20/Equipo_LAAD_ViniloM
 
 Acta Reunion W4  [24/04/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EbLNe5MClUxFgvdviyVfH54B9nQ8LCtfPrD6RWPScnSufg?e=XBLj9a)
 
-Acta Reunion W5  [02/05/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EbLNe5MClUxFgvdviyVfH54B9nQ8LCtfPrD6RWPScnSufg?e=XBLj9a)
 
 ### Despliegue del BackEnd
 El backend se publico en Heroku, de manera que la aplicacion movil se pueda conectar sin problema a el.
