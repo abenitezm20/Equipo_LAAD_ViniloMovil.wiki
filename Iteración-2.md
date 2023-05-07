@@ -33,5 +33,7 @@ El siguiente diseño arquitectónico contiene las HU listadas anteriormente incl
 ### Diagrama de clases
 ![image](https://user-images.githubusercontent.com/111399963/236696330-f49bc9da-b64b-4c11-8601-c3de124c1827.png)
 
+### Estrategia de pruebas automatizadas
+La estrategia de pruebas se plantea en el siguiente [enlace](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11415759/Estrategia.de.pruebas.-.Segundo.Spring.pdf)
 
 
