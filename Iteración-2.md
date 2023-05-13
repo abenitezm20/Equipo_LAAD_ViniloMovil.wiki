@@ -2,13 +2,11 @@
 
 Acta Reunión W5 [02/05/2023](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11415716/Acta.Reunion.-.2023-05-02.pdf)
 
-
+***
 
 ## Avance aplicación (APK)
 El APK generado es a partir de la rama dev mientras termina la iteración y se genera la entrega completa con release.
 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_ochoas_uniandes_edu_co/ETBJZWHl1hdLjcfPIEti30YBO_81qy1pp2qS-ovkox9htQ?e=uh8h0n)
-
-
 
 ***
 
@@ -24,16 +22,31 @@ Continuando con el desarrollo de la aplicación móvil en esta segunda iteració
 El siguiente diseño arquitectónico contiene las HU listadas anteriormente incluyendo el diagrama de componentes, paquetes y clases:
 
 ### Diagrama de componentes
-![image](https://user-images.githubusercontent.com/111399963/236696279-4e6d53e0-f75e-4c2b-aeea-2e9c29007120.png)
-
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111323164/0e99b67e-d7e4-4d4d-8260-8085dfaa0955)
 
 ### Diagrama de paquetes
-![image](https://user-images.githubusercontent.com/111399963/236696313-7655edf0-225e-4e1a-90a2-235eafdde26f.png)
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111323164/85497f46-5f2c-4295-bb13-973ef5cfa3ba)
 
 ### Diagrama de clases
-![image](https://user-images.githubusercontent.com/111399963/236696330-f49bc9da-b64b-4c11-8601-c3de124c1827.png)
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111323164/93df5165-0428-4e3b-b1f7-f65a13840c51)
 
-### Estrategia de pruebas automatizadas
+***
+
+## Estrategia de pruebas automatizadas
 La estrategia de pruebas se plantea en el siguiente [enlace](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11415759/Estrategia.de.pruebas.-.Segundo.Spring.pdf)
 
+***
+
+## Micro Optimizaciones
+Las micro optimizaciones realizadas en la aplicación móvil se pueden encontrar en la rama [feature/Optimizaciones](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/tree/feature/Optimizaciones)
+
+Se realizó la inspección del código de la aplicación ajustando las siguientes observaciones para tener un mejor rendimiento y ser más eficientes con el consumo de los recursos de los dispositivos donde se instala la aplicación:
+
+### Performance
+* Overdraw: Painting regions more than once: Se ajusta la aplicación para utilizar un color de fondo como tema y no sobre pintar en cada actividad o fragmento.
+* Unused resources make applications larger and slow down builds: Se eliminan recursos como strings, colores, dimensiones, layouts y objetos no utilizados por la aplicación.
+
+### Internationalization
+* Padding and margin symmetry: Ajustes de textos que tienen margen para tener simetría al imprimir en las listas de información.
+* Hardcoded text: Creación de strings como recursos.
 
