@@ -1,6 +1,7 @@
 ## Actas Reuniones:
 
 Acta Reunión W5 [02/05/2023](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11415716/Acta.Reunion.-.2023-05-02.pdf)
+Acta Reunión W6 [08/05/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EQZoy8lbBgJMqdHecFipscwBhNksAtyqk6FPhCfWXx2sWg?e=98dWin)
 
 ***
 
