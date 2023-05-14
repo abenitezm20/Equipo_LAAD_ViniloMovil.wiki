@@ -31,7 +31,7 @@ El backlog completo se puede consultar [aqui](https://github.com/users/abenitezm
 ### Flujo de Actividades
 [WireFrame Vinilos](https://marvelapp.com/prototype/jbdci2e/screen/91177172)
 
-![flowmap_Vinilos](https://user-images.githubusercontent.com/111399963/232333710-a19c35fc-8ba9-4e57-9927-f26e8bb1292c.png)
+![flowmap_Vinilos](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111399963/e03a4d58-271e-4c7f-946e-4eef98846b8d)
 
 
 ### Retrospectiva
