@@ -47,6 +47,19 @@ Pruebas en Dispositivo Fisico Android
 
 ![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/6985a4c9-d273-4953-b272-ce022cfaf123)
 
+
+### Pruebas de reconocimiento con Firebase Testlab
+Tambien se ejecutaron las pruebas de reconocimiento de la interfaz grafica de la aplicación movil
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/d0a0a42c-9cac-44d7-9157-38906f083405)
+
+Registro de Reconocimiento
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/36f55de8-d1ce-4ff1-8902-e2548abec345)
+
+Rendimiento del dispositivo durante la prueba
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/a617913b-bf54-4f7b-a11b-c2cea014e0e1)
+
+Por ultimo, se deja rastro de la prueba realizada en el siguiente [Video](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/f56203bf-7abf-4638-b534-de689449d3d7)
+
 ***
 
 ## Micro Optimizaciones
