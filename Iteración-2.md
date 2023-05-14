@@ -37,6 +37,16 @@ El siguiente diseño arquitectónico contiene las HU listadas anteriormente incl
 ## Estrategia de pruebas automatizadas
 La estrategia de pruebas se plantea en el siguiente [enlace](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11415759/Estrategia.de.pruebas.-.Segundo.Spring.pdf)
 
+Los resultados de las pruebas con Expresso fueron los siguientes:
+
+Pruebas en Dispositivo Emulado
+
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/81becbf2-ca78-4f24-be73-83b9c2e14664)
+
+Pruebas en Dispositivo Fisico Android
+
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/54aef254-44ab-4b50-8b31-e8cbc2baa927)
+
 ***
 
 ## Micro Optimizaciones
