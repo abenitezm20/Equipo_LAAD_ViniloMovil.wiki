@@ -41,11 +41,11 @@ Los resultados de las pruebas con Expresso fueron los siguientes:
 
 Pruebas en Dispositivo Emulado
 
-![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/81becbf2-ca78-4f24-be73-83b9c2e14664)
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/52771e73-7955-4686-9641-9c6ebfb172a0)
 
 Pruebas en Dispositivo Fisico Android
 
-![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/54aef254-44ab-4b50-8b31-e8cbc2baa927)
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/6985a4c9-d273-4953-b272-ce022cfaf123)
 
 ***
 
