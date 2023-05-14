@@ -52,3 +52,6 @@ Se realizó la inspección del código de la aplicación ajustando las siguiente
 * Padding and margin symmetry: Ajustes de textos que tienen margen para tener simetría al imprimir en las listas de información.
 * Hardcoded text: Creación de strings como recursos.
 
+### Accessibilidad
+* contentDescription: Agregar el tag android:contentDescription en las imagenes para favorecer la accesibilidad de la aplicación
+
