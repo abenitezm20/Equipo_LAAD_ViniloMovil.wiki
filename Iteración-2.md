@@ -81,6 +81,6 @@ Se realizó la inspección del código de la aplicación ajustando las siguiente
 ***
 
 ## Perfilamiento
-Una vez realizadas las micro optimizaciones se procede a realizar un perfilamiento de la aplicacion, para verificar el comportamiento a nivel de CPU, Memoria y Energia.
+Una vez realizadas las micro optimizaciones se procede a realizar un perfilamiento de la aplicacion, para verificar el comportamiento a nivel de CPU, Memoria y Energia en diferentes dispositivos.
 
-![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/7cd5c52f-c086-40ef-88f3-6a408035d0d9)
+[Informe](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EZ3CMdsA8uBPqtaKofwn77sBuwdJj41BfeD0o0JP-iGPkg?e=CaFzta)
