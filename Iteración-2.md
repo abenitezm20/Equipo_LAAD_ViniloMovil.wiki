@@ -10,6 +10,7 @@ Acta Reunión W6 [08/05/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/
 El APK generado es a partir de la rama dev mientras termina la iteración y se genera la entrega completa con release.
 [APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_ochoas_uniandes_edu_co/ETBJZWHl1hdLjcfPIEti30YBO_81qy1pp2qS-ovkox9htQ?e=uh8h0n)
 
+_**Nota:**_ _Si ya cuenta con la aplicación instalada por favor desistalarla, esto para evitar errores en la nueva instalación._
 ***
 
 ## Diseño arquitectónico
