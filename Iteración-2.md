@@ -81,6 +81,4 @@ Se realizó la inspección del código de la aplicación ajustando las siguiente
 ***
 
 ## Perfilamiento
-Una vez realizadas las micro optimizaciones se procede a realizar un perfilamiento de la aplicacion, para verificar el comportamiento a nivel de CPU, Memoria y Energia en diferentes dispositivos.
-
-[Informe](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EZ3CMdsA8uBPqtaKofwn77sBuwdJj41BfeD0o0JP-iGPkg?e=CaFzta)
+Una vez realizadas las micro optimizaciones se procede a realizar un perfilamiento de la aplicacion, para verificar el comportamiento a nivel de CPU, Memoria y Energia en diferentes dispositivos. El resultado en el presente [Informe](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EZ3CMdsA8uBPqtaKofwn77sBuwdJj41BfeD0o0JP-iGPkg?e=CaFzta)
