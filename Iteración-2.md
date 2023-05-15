@@ -36,7 +36,9 @@ El siguiente diseño arquitectónico contiene las HU listadas anteriormente incl
 ***
 
 ## Estrategia de pruebas automatizadas
-La estrategia de pruebas se plantea en el siguiente [enlace](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11415759/Estrategia.de.pruebas.-.Segundo.Spring.pdf)
+La estrategia de pruebas se plantea en el siguiente [enlace](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11473790/Estrategia.de.pruebas.-.Segundo.Sprint.pdf)
+
+
 
 Los resultados de las pruebas con Expresso fueron los siguientes:
 
