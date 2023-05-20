@@ -85,3 +85,21 @@ Se realizó la inspección del código de la aplicación ajustando las siguiente
 
 ## Perfilamiento
 Una vez realizadas las micro optimizaciones se procede a realizar un perfilamiento de la aplicacion, para verificar el comportamiento a nivel de CPU, Memoria y Energia en diferentes dispositivos. El resultado en el presente [Informe](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EZ3CMdsA8uBPqtaKofwn77sBuwdJj41BfeD0o0JP-iGPkg?e=CaFzta)
+
+***
+## Burn Down Chart
+A continuación podemos observar que el cierra de las dos HU planeadas se realizo el día domingo de la segunda semana, esto debido a la dependencia que existia entre las HU, por lo que el desarrollo de las actividades eran secuenciales segun cada integrante iba culminando. A pesar de dicha dependencia se logro la realización de cada una de las actividades y por ende el cierre de las HU planeadas para el Spring.
+
+![image](https://user-images.githubusercontent.com/111399963/236648553-9fd3a00b-684d-4e8c-9822-bc15a63b5be1.png)
+
+
+## Reflexión de la estimación
+La iteración 1 estaba compuesta por el desarrollo de las HU001 - Consultar Catalogo de albumes y HU003 - Consultar listado de artistas, para el desarrollo de estas se definieron de manera general 9 actividades las cuales incluían el despliegue del backend en Heroku, la creación de un menú para la interacción entre fragmentos y la generación de los listados de albumes y artistas. En la estimación de estas inicialmente se definió el mayor puntaje de 8PHU a la HU001 esto debido a que en el desarrollo de esta se debía trabajar la puesta en marcha de la base del proyecto, la cual fue una estimación acertada ya que implicaba mayor esfuerzo respecto a las demás. Una vez implementada esta base inicial el desarrollo de la segunda HU fue mucho más rápido lo cual reafirmo la puntuación de 3PHU estimadas para esta.
+
+
+### Retrospectiva Iteración 2
+
+Enlace [Miro](https://miro.com/app/board/uXjVMH4pVRY=/?share_link_id=95353937779)
+
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/2ab1e171-7bd3-4639-abf1-472ddc0ff0a8)
+
