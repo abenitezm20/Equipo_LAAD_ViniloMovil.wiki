@@ -90,7 +90,9 @@ Una vez realizadas las micro optimizaciones se procede a realizar un perfilamien
 ## Burn Down Chart
 A continuación podemos observar que el cierra de las tres HU planeadas para la iteración 2 se realizo el día domingo de la cuarta semana, esto debido a la dependencia que existia entre las HU, por lo que el desarrollo de las actividades eran secuenciales segun cada integrante iba culminando. Adicional a esto, en la semana 3 se incorporaron items adicionales para las pruebas y el perfilamiento que no estaban en las actividades adicionales pero que hacian parte de las historias como tal. A pesar de dicha dependencia se logro la realización de cada una de las actividades y por ende el cierre de las HU planeadas para el Spring.
 
-![image](https://user-images.githubusercontent.com/111399963/236648553-9fd3a00b-684d-4e8c-9822-bc15a63b5be1.png)
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/5446d0c5-4231-46a7-b0a0-b306227eed75)
+
+
 
 
 ## Reflexión de la estimación
