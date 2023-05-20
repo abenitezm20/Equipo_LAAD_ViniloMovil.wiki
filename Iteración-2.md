@@ -95,9 +95,9 @@ A continuación podemos observar que el cierra de las tres HU planeadas para la 
 
 ## Reflexión de la estimación
 La iteración 2 estaba compuesta por el desarrollo de las siguientes historias:
-HU002 - Consultar Información Detallada de un Album 
-HU005 - Consultar listado de Coleccionistas
-HU006 - Consultar Información Detallada de Coleccionista
+* HU002 - Consultar Información Detallada de un Album 
+* HU005 - Consultar listado de Coleccionistas
+* HU006 - Consultar Información Detallada de Coleccionista
  
 
 Para el desarrollo de estas HU se definieron de manera general 13 actividades las cuales desarrollaton el avance de producto, se corrigieron issues y se mejoro el consumo de memoria segun los test realizados. Respecto a la estimación, se desarrollo la HU Base que es Hu002, la estimación de 5PHU fue la correcta ya que implicaba un esfuerzo adicional aun cuando ya la base del producto estaba construida, de la misma manera la HU006 que tenia los mismos 5PHU fue correcta por que tenia una dificultad similar. Por ultimo la Hu005 de 3PHU su desarrollo fue menos complejo que la HUBase por lo que tambien su estimacion fue correcta. En general las estimacion fueron acertadas e incluso permitio adicionar actividades productos de las pruebas y del afinamiento realizado.
