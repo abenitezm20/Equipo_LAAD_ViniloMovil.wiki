@@ -88,13 +88,19 @@ Una vez realizadas las micro optimizaciones se procede a realizar un perfilamien
 
 ***
 ## Burn Down Chart
-A continuación podemos observar que el cierra de las dos HU planeadas se realizo el día domingo de la segunda semana, esto debido a la dependencia que existia entre las HU, por lo que el desarrollo de las actividades eran secuenciales segun cada integrante iba culminando. A pesar de dicha dependencia se logro la realización de cada una de las actividades y por ende el cierre de las HU planeadas para el Spring.
+A continuación podemos observar que el cierra de las tres HU planeadas para la iteración 2 se realizo el día domingo de la cuarta semana, esto debido a la dependencia que existia entre las HU, por lo que el desarrollo de las actividades eran secuenciales segun cada integrante iba culminando. Adicional a esto, en la semana 3 se incorporaron items adicionales para las pruebas y el perfilamiento que no estaban en las actividades adicionales pero que hacian parte de las historias como tal. A pesar de dicha dependencia se logro la realización de cada una de las actividades y por ende el cierre de las HU planeadas para el Spring.
 
 ![image](https://user-images.githubusercontent.com/111399963/236648553-9fd3a00b-684d-4e8c-9822-bc15a63b5be1.png)
 
 
 ## Reflexión de la estimación
-La iteración 1 estaba compuesta por el desarrollo de las HU001 - Consultar Catalogo de albumes y HU003 - Consultar listado de artistas, para el desarrollo de estas se definieron de manera general 9 actividades las cuales incluían el despliegue del backend en Heroku, la creación de un menú para la interacción entre fragmentos y la generación de los listados de albumes y artistas. En la estimación de estas inicialmente se definió el mayor puntaje de 8PHU a la HU001 esto debido a que en el desarrollo de esta se debía trabajar la puesta en marcha de la base del proyecto, la cual fue una estimación acertada ya que implicaba mayor esfuerzo respecto a las demás. Una vez implementada esta base inicial el desarrollo de la segunda HU fue mucho más rápido lo cual reafirmo la puntuación de 3PHU estimadas para esta.
+La iteración 2 estaba compuesta por el desarrollo de las siguientes historias:
+HU002 - Consultar Información Detallada de un Album 
+HU005 - Consultar listado de Coleccionistas
+HU006 - Consultar Información Detallada de Coleccionista
+ 
+
+Para el desarrollo de estas HU se definieron de manera general 13 actividades las cuales desarrollaton el avance de producto, se corrigieron issues y se mejoro el consumo de memoria segun los test realizados. Respecto a la estimación, se desarrollo la HU Base que es Hu002, la estimación de 5PHU fue la correcta ya que implicaba un esfuerzo adicional aun cuando ya la base del producto estaba construida, de la misma manera la HU006 que tenia los mismos 5PHU fue correcta por que tenia una dificultad similar. Por ultimo la Hu005 de 3PHU su desarrollo fue menos complejo que la HUBase por lo que tambien su estimacion fue correcta. En general las estimacion fueron acertadas e incluso permitio adicionar actividades productos de las pruebas y del afinamiento realizado.
 
 
 ### Retrospectiva Iteración 2
