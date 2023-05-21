@@ -22,9 +22,12 @@ Continuando con el desarrollo de la aplicación móvil en esta tercera iteració
 El siguiente diseño arquitectónico contiene las HU listadas anteriormente incluyendo el diagrama de componentes, paquetes y clases:
 
 ### Diagrama de componentes
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111323164/206248fe-9f89-48ac-976a-8f61a0ba6e60)
 
 ### Diagrama de paquetes
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111323164/3110fb40-7125-425c-9afc-0d4174470f1b)
 
 ### Diagrama de clases
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111323164/4ac729b4-3088-4cd5-8cc3-1437d5c06f7e)
 
 
