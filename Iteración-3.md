@@ -30,4 +30,11 @@ El siguiente diseño arquitectónico contiene las HU listadas anteriormente incl
 ### Diagrama de clases
 ![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111323164/4ac729b4-3088-4cd5-8cc3-1437d5c06f7e)
 
+***
+## Estrategia de pruebas
+La estrategia de pruebas se plantea en el siguiente enlace
+
+
+***
+## Artefactos de prueba
 
