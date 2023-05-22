@@ -4,6 +4,7 @@ Acta Reunión W7 [16/05/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/
 ***
 ## Aplicación (APK)
 _**Nota:**_ _Si ya cuenta con la aplicación instalada por favor desinstalarla, esto para evitar errores en la nueva instalación._
+[APK](https://uniandes-my.sharepoint.com/:u:/g/personal/d_ochoas_uniandes_edu_co/Ed0IyTmnl9pIi9sXG3C03IABxjC7DU3w26TKTSWJl2RHng?e=viHtWQ)
 
 ***
 
