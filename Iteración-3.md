@@ -37,5 +37,18 @@ La estrategia de pruebas se plantea en el siguiente enlace
 
 
 ***
-## Artefactos de prueba
+## Micro Optimizaciones
+Las micro optimizaciones realizadas en la aplicación móvil se pueden encontrar en la rama [feature/Optimizaciones2](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/tree/feature/Optimizaciones2)
+
+Se realizó la inspección del código de la aplicación ajustando las siguientes observaciones para tener un mejor rendimiento y ser más eficientes con el consumo de los recursos de los dispositivos donde se instala la aplicación:
+
+### Performance
+* Overdraw: Painting regions more than once: Se ajusta la aplicación para utilizar un color de fondo como tema y no sobre pintar en cada actividad o fragmento.
+* Unused resources make applications larger and slow down builds: Se eliminan recursos como strings, colores, dimensiones, layouts y objetos no utilizados por la aplicación.
+
+### Internationalization
+* Hardcoded text: Creación de strings como recursos.
+
+### Usabilidad
+* Missing inputType: Se agregan los tipos de entrada para mejorar la usabilidad y optimizar los teclados de entrada
 
