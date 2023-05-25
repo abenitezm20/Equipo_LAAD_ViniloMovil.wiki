@@ -52,3 +52,16 @@ Se realizó la inspección del código de la aplicación ajustando las siguiente
 ### Usabilidad
 * Missing inputType: Se agregan los tipos de entrada para mejorar la usabilidad y optimizar los teclados de entrada
 
+
+***
+## Reporte accesibilidad
+
+Mediante la aplicación “Prueba de accesibilidad” desarrollada por Google, se escanea la aplicación con el fin de analizar la interfaz de usuario y ajustar las características que recomiendan para mejorar la accesibilidad.
+
+Para realizar el análisis solo basta con instalar la [aplicación](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor&hl=es_CO&gl=US) directamente desde la tienda, habilitar los permisos requeridos y navegar por la aplicación. Durante esto la aplicación tomará capturas y realizará el reporte con las recomendaciones. Dentro de las recomendaciones se ajustó el nivel de contraste y tamaños en los elementos de la aplicación.
+
+Los reportes realizados los puedes ubicar aquí
+[pruebas accesibilidad álbumes.zip](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11560416/pruebas.accesibilidad.albumes.zip)  
+
+
+Los ajustes realizados se pueden observar en la rama [feature/AccesibilidadAlbumes](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/tree/feature/AccesibilidadAlbumes)
