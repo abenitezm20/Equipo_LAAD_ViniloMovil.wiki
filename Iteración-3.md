@@ -37,7 +37,7 @@ El siguiente diseño arquitectónico contiene las HU listadas anteriormente incl
 
 ***
 ## Estrategia de pruebas
-La estrategia de pruebas se plantea en el siguiente enlace
+La estrategia de pruebas se plantea en el siguiente [enlace]([https://uniandes-my.sharepoint.com/:w:/r/personal/d_ochoas_uniandes_edu_co/Documents/M%C3%[…]=wcd2f6cbca7cf40bd92095a98922abb5e&csf=1&web=1&e=b1Sypa](https://uniandes-my.sharepoint.com/:w:/r/personal/d_ochoas_uniandes_edu_co/Documents/M%C3%B3viles/Entrega%203/Estrategia%20pruebas.docx?d=wcd2f6cbca7cf40bd92095a98922abb5e&csf=1&web=1&e=b1Sypa))
 
 
 Los resultados de las pruebas con Expresso fueron los siguientes:
