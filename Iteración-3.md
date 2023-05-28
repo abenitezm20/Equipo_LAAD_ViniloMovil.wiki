@@ -1,6 +1,8 @@
 ## Actas Reuniones:
 Acta Reunión W7 [16/05/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/EdtjDTGxKfBBpGSVdG6gaqcBBGMel87CcLY8kYd9To25TQ?e=YxKcPu)
 
+Acta Reunión W8 [23/05/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/a_benitezm_uniandes_edu_co/Edim_D6PuNNNlfCxfgDwD00BerL4CkrjKQqObo7r0oGEAQ?e=7jfuXC)
+
 ***
 ## Aplicación (APK)
 _**Nota:**_ _Si ya cuenta con la aplicación instalada por favor desinstalarla, esto para evitar errores en la nueva instalación._
