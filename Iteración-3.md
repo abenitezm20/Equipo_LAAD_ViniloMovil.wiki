@@ -68,7 +68,7 @@ Revisión de accesibilidad durante la prueba
 
 
 ***
-## Micro Optimizaciones
+## Buenas prácticas y micro optimizaciones
 Las micro optimizaciones realizadas en la aplicación móvil se pueden encontrar en la rama [feature/Optimizaciones2](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/tree/feature/Optimizaciones2)
 
 Se realizó la inspección del código de la aplicación ajustando las siguientes observaciones para tener un mejor rendimiento y ser más eficientes con el consumo de los recursos de los dispositivos donde se instala la aplicación:
@@ -82,6 +82,12 @@ Se realizó la inspección del código de la aplicación ajustando las siguiente
 
 ### Usabilidad
 * Missing inputType: Se agregan los tipos de entrada para mejorar la usabilidad y optimizar los teclados de entrada
+
+Adicional a las optimizaciones realizadas y con el fin de continuar con el mejoramiento y el buen uso de los recursos se realizaron las siguientes practicas:
+Uso de la herramienta Glide para manejar cache con las imágenes utilizadas por la aplicación. Esto evita el uso de red, baja el consumo de energía y aprovecha de mejor forma la memoria.
+La aplicación utiliza el patrón repositorio y el uso de Room para reducir el consumo de los servicios REST expuestos por el backend creando tablas que almacenan la información obtenida.
+Se implementa Service Adpater para encapsular los consumos del API Rest del backend
+Para evitar ANRs se utilizaron corutine para manejar de forma asíncrona la comunicación con el backend.
 
 
 ***
