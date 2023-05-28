@@ -83,3 +83,8 @@ Los reportes realizados los puedes ubicar aquí
 
 
 Los ajustes realizados se pueden observar en la rama [feature/AccesibilidadAlbumes](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/tree/feature/AccesibilidadAlbumes)
+
+## Perfilamiento
+Una vez realizadas las micro optimizaciones se procede a realizar un perfilamiento de la aplicacion, para verificar el comportamiento a nivel de CPU, Memoria y Energia en diferentes dispositivos. El resultado lo podemos visualizar en el siguiente [Reporte Perfilamiento Vinilo App.pdf](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11585010/Reporte.Perfilamiento.Vinilo.App.pdf)
+
+
