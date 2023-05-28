@@ -54,6 +54,17 @@ Pruebas en Dispositivo Fisico Android
 Tambien se ejecutaron las pruebas de reconocimiento de la interfaz grafica de la aplicación movil
 ![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/701775ea-e62e-4253-9803-343de4072524)
 
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/a19ba353-53fb-4788-af22-3f8554c00fe2)
+
+Registro de Reconocimiento
+
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/fb3de925-f95a-4c31-9878-e5859b8212a9)
+
+Rendimiento del dispositivo durante la prueba
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/ae736651-3bad-4014-a0d0-8dac21cb3e20)
+
+Revisión de accesibilidad durante la prueba
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/081fa78b-6aa9-4068-b704-f88d52b78282)
 
 
 ***
