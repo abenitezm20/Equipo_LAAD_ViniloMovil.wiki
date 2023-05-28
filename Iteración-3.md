@@ -40,12 +40,12 @@ El siguiente diseño arquitectónico contiene las HU listadas anteriormente incl
 La estrategia de pruebas se plantea en el siguiente [enlace](https://uniandes-my.sharepoint.com/:w:/r/personal/d_ochoas_uniandes_edu_co/Documents/M%C3%B3viles/Entrega%203/Estrategia%20pruebas.docx?d=wcd2f6cbca7cf40bd92095a98922abb5e&csf=1&web=1&e=b1Sypa)
 
 Durante la ejecución de las pruebas se encontraron los siguientes errores:
-Botón sin ninguna acción [34] (https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/34)
-Fecha artistas sin formato [35]( https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/35)
-Descripción álbum no tiene scroll [39] (https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/39)
-Detalle coleccionista sin scroll [44](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/44)
-No se puede visualizar detalle de álbum creado [52](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/52)
-No se visualiza el botón crear álbum [54](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/54)
+* Botón sin ninguna acción [34](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/34)
+* Fecha artistas sin formato [35](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/35)
+* Descripción álbum no tiene scroll [39](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/39)
+* Detalle coleccionista sin scroll [44](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/44)
+* No se puede visualizar detalle de álbum creado [52](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/52)
+* No se visualiza el botón crear álbum [54](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/54)
 
 
 Los resultados de las pruebas con Expresso fueron los siguientes:
