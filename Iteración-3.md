@@ -37,14 +37,19 @@ El siguiente diseño arquitectónico contiene las HU listadas anteriormente incl
 ## Estrategia de pruebas
 La estrategia de pruebas se plantea en el siguiente enlace
 
+
 Los resultados de las pruebas con Expresso fueron los siguientes:
 
 Pruebas en Dispositivo Emulado
+
 ![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/0a16c41a-6d32-415e-8ea1-3d9440242a0e)
 
 Pruebas en Dispositivo Fisico Android
+
 ![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/af262a26-6483-485f-9f32-7bba917e47a1)
 
+### Pruebas de reconocimiento con Firebase Testlab
+Tambien se ejecutaron las pruebas de reconocimiento de la interfaz grafica de la aplicación movil
 
 
 ***
