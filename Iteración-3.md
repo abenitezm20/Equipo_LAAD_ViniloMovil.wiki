@@ -91,8 +91,10 @@ Mediante la aplicación “Prueba de accesibilidad” desarrollada por Google, s
 
 Para realizar el análisis solo basta con instalar la [aplicación](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor&hl=es_CO&gl=US) directamente desde la tienda, habilitar los permisos requeridos y navegar por la aplicación. Durante esto la aplicación tomará capturas y realizará el reporte con las recomendaciones. Dentro de las recomendaciones se ajustó el nivel de contraste y tamaños en los elementos de la aplicación.
 
-Los reportes realizados los puedes ubicar aquí
-[pruebas accesibilidad álbumes.zip](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11560416/pruebas.accesibilidad.albumes.zip)  
+Los reportes realizados los puedes ubicar aquí:
+* [Pruebas Accesibilidad álbumes](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11560416/pruebas.accesibilidad.albumes.zip)
+* [Pruebas Accesibilidad Globales](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11585059/pruebas.accesibilidad.globales.zip)
+
 
 
 Los ajustes realizados se pueden observar en la rama [feature/AccesibilidadAlbumes](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/tree/feature/AccesibilidadAlbumes)
