@@ -50,6 +50,8 @@ Pruebas en Dispositivo Fisico Android
 
 ### Pruebas de reconocimiento con Firebase Testlab
 Tambien se ejecutaron las pruebas de reconocimiento de la interfaz grafica de la aplicación movil
+![image](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/assets/111475768/701775ea-e62e-4253-9803-343de4072524)
+
 
 
 ***
