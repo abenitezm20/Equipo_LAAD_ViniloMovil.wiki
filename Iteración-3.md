@@ -83,11 +83,12 @@ Se realizó la inspección del código de la aplicación ajustando las siguiente
 ### Usabilidad
 * Missing inputType: Se agregan los tipos de entrada para mejorar la usabilidad y optimizar los teclados de entrada
 
+### Buenas prácticas
 Adicional a las optimizaciones realizadas y con el fin de continuar con el mejoramiento y el buen uso de los recursos se realizaron las siguientes practicas:
-Uso de la herramienta Glide para manejar cache con las imágenes utilizadas por la aplicación. Esto evita el uso de red, baja el consumo de energía y aprovecha de mejor forma la memoria.
-La aplicación utiliza el patrón repositorio y el uso de Room para reducir el consumo de los servicios REST expuestos por el backend creando tablas que almacenan la información obtenida.
-Se implementa Service Adpater para encapsular los consumos del API Rest del backend
-Para evitar ANRs se utilizaron corutine para manejar de forma asíncrona la comunicación con el backend.
+* Uso de la herramienta Glide para manejar cache con las imágenes utilizadas por la aplicación. Esto evita el uso de red, baja el consumo de energía y aprovecha de mejor forma la memoria.
+* La aplicación utiliza el patrón repositorio y el uso de Room para reducir el consumo de los servicios REST expuestos por el backend creando tablas que almacenan la información obtenida.
+* Se implementa Service Adpater para encapsular los consumos del API Rest del backend
+* Para evitar ANRs se utilizaron corutine para manejar de forma asíncrona la comunicación con el backend.
 
 
 ***
