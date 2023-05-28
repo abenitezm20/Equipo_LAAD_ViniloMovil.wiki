@@ -37,7 +37,9 @@ El siguiente diseño arquitectónico contiene las HU listadas anteriormente incl
 
 ***
 ## Estrategia de pruebas
-La estrategia de pruebas se plantea en el siguiente [enlace](https://uniandes-my.sharepoint.com/:w:/r/personal/d_ochoas_uniandes_edu_co/Documents/M%C3%B3viles/Entrega%203/Estrategia%20pruebas.docx?d=wcd2f6cbca7cf40bd92095a98922abb5e&csf=1&web=1&e=b1Sypa)
+La estrategia de pruebas se plantea en el siguiente [enlace](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/files/11585164/Estrategia.pruebas.pdf)
+
+
 
 Durante la ejecución de las pruebas se encontraron los siguientes errores:
 * Botón sin ninguna acción [34](https://github.com/abenitezm20/Equipo_LAAD_ViniloMovil/issues/34)
